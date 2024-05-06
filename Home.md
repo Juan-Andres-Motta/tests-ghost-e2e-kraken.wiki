@@ -10,3 +10,5 @@ Escenarios de prueba
 * Editar página: Comprobar que los usuarios puedan editar las páginas existentes según sea necesario. Esto incluye modificar el contenido, el título, la estructura de la página, etc., y garantizar que los cambios se guarden correctamente y se reflejen en el sitio web.
 * Eliminar página: Asegurar que los usuarios puedan eliminar páginas de manera efectiva. Esto implica seleccionar la página a eliminar y confirmar que se elimine correctamente del sitio web y de la base de datos.
 * Actualizar color base de la página: Verificar que los usuarios puedan actualizar el color base del tema o diseño del sitio web. Esto implica seleccionar un nuevo color base y confirmar que se aplique correctamente en todo el sitio web, incluyendo textos, fondos, botones, etc.
+
+Ventajas y desventajas
