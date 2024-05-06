@@ -12,3 +12,5 @@ Escenarios de prueba
 * Actualizar color base de la página: Verificar que los usuarios puedan actualizar el color base del tema o diseño del sitio web. Esto implica seleccionar un nuevo color base y confirmar que se aplique correctamente en todo el sitio web, incluyendo textos, fondos, botones, etc.
 
 Ventajas y desventajas
+
+Playwright ofrece una API moderna y potente que permite la automatización de pruebas en múltiples navegadores y plataformas, lo que brinda flexibilidad y garantiza la estabilidad de las pruebas. Su soporte para varios lenguajes y capacidades avanzadas, como la grabación de pruebas interactivas, lo convierten en una opción atractiva para equipos de desarrollo. Sin embargo, su curva de aprendizaje puede resultar empinada para principiantes, y su documentación exhaustiva puede ser abrumadora. Además, puede requerir recursos de hardware significativos al ejecutar pruebas en múltiples entornos, y puede haber limitaciones en la compatibilidad con algunas funcionalidades específicas de los navegadores. 
